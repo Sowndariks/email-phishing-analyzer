@@ -1,0 +1,6 @@
+From: "PayPal Support" <support@paypal.com>
+Reply-To: help@paypa1.com
+Subject: URGENT: Your account will be suspended
+Authentication-Results: mx.example.com; spf=fail; dkim=fail; dmarc=fail
+
+Dear user, verify now at http://paypa1-secure.com/login or visit https://paypal.com

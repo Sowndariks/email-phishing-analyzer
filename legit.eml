@@ -1,0 +1,8 @@
+From: College Library <library@mycollege.edu>
+Reply-To: library@mycollege.edu
+Subject: Please verify your email for the library portal
+Authentication-Results: mx.example.com; spf=pass; dkim=pass; dmarc=pass
+
+Hello, please confirm your email address for the library portal.
+https://mycollege.edu/verify
+Thank you, Library Team
