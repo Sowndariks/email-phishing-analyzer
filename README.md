@@ -35,6 +35,3 @@ All sample emails are fake.
 - Better domain matching
 - Link reputation checks
 - Daily statistics report
-
-## About
-[One or two sentences in your own words: that you built this while learning Python and phishing analysis, and used AI as a tutor.]
